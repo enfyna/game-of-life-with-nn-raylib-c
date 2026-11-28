@@ -13,7 +13,7 @@
 # run
 
     make data
-    make train
+    make net
     make run
 
 # configure trained network
